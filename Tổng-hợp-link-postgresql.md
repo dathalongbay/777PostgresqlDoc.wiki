@@ -4,3 +4,4 @@
 ### http://www.postgresqltutorial.com/postgresql-stored-procedures/
 ### http://www.postgresqltutorial.com/postgresql-php/connect/
 ### http://www.postgresqltutorial.com/postgresql-php/insert/
+### http://www.postgresqltutorial.com/postgresql-string-functions/
