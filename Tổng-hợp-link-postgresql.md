@@ -6,3 +6,4 @@
 ### http://www.postgresqltutorial.com/postgresql-php/insert/
 ### http://www.postgresqltutorial.com/postgresql-string-functions/
 ### https://viblo.asia/p/gioi-thieu-ve-mysql-replication-master-slave-bxjvZYwNkJZ
+### http://www.postgresqltutorial.com/postgresql-select/
